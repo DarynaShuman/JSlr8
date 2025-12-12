@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Магазин квадрокоптерів — Головна</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">QuadStore</div>
+    <button class="cart-button" id="cartButton" aria-label="Корзина">
+      🛒
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main class="container">
+    <h1>Магазин квадрокоптерів</h1>
+    <p class="subtitle">
+      Оберіть квадрокоптер та додайте його до корзини. Кількість можна задати одразу
+      під час додавання. Корзина зберігається у браузері.
+    </p>
+
+    <section class="products-grid" id="productsGrid">
+      <!-- Товари генерує script.js -->
+    </section>
+  </main>
+
+  <!-- Модальне вікно вибору кількості -->
+  <div class="modal-backdrop" id="qtyModal">
+    <div class="modal">
+      <h2>Вкажіть кількість</h2>
+      <p id="qtyModalProduct"></p>
+      <label>
+        Кількість:
+        <input type="number" id="qtyInput" min="1" value="1" />
+      </label>
+      <div class="modal-actions">
+        <button id="qtyCancelBtn" class="btn-secondary">Скасувати</button>
+        <button id="qtyOkBtn" class="btn-primary">Додати</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальне вікно підтвердження додавання -->
+  <div class="modal-backdrop" id="addedModal">
+    <div class="modal">
+      <h2>Товар додано до корзини ✅</h2>
+      <p id="addedModalText"></p>
+      <div class="modal-actions">
+        <button id="addedBackBtn" class="btn-secondary">Продовжити покупки</button>
+        <button id="addedGoCartBtn" class="btn-primary">Перейти у корзину</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модалка "Корзина порожня" -->
+  <div class="modal-backdrop" id="emptyCartModal">
+    <div class="modal">
+      <h2>Корзина порожня 🕊</h2>
+      <p>Додайте хоча б один квадрокоптер, щоб перейти до оформлення.</p>
+      <div class="modal-actions">
+        <button id="emptyCartCloseBtn" class="btn-primary">Зрозуміло</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

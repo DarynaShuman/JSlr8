@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Магазин квадрокоптерів — Корзина</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">QuadStore</div>
+    <button class="cart-button" id="cartButton" aria-label="Корзина">
+      🛒
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main class="container">
+    <h1>Корзина</h1>
+    <p class="subtitle">
+      Тут відображаються всі обрані квадрокоптери, їх кількість і вартість.
+    </p>
+
+    <section id="cartContent">
+      <!-- Вміст корзини генерує script.js -->
+    </section>
+
+    <div class="cart-actions" id="cartActions" style="display:none;">
+      <div class="cart-total">
+        Загальна сума: <span id="cartTotal">0</span> грн
+      </div>
+      <div class="cart-buttons">
+        <button id="backToShopBtn" class="btn-secondary">Повернутись до покупок</button>
+        <button id="payBtn" class="btn-primary">Оплатити</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Модалка "Корзина порожня" -->
+  <div class="modal-backdrop" id="emptyCartModal">
+    <div class="modal">
+      <h2>Корзина порожня 🕊</h2>
+      <p>Поки що немає обраних товарів. Поверніться до магазину.</p>
+      <div class="modal-actions">
+        <button id="emptyCartCloseBtn" class="btn-primary">До магазину</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модалка оплати -->
+  <div class="modal-backdrop" id="paymentModal">
+    <div class="modal">
+      <h2>Оплата успішна ✅</h2>
+      <p>Дякуємо за покупку! Ваше замовлення прийнято до обробки.</p>
+      <div class="modal-actions">
+        <button id="paymentOkBtn" class="btn-primary">Повернутись до магазину</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
